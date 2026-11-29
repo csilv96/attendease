@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AttendEase · My attendance (US-12)</title>
+  <meta name="description" content="AttendEase demo: student attendance summary (user story US-12), deployed with GitHub Actions and GitHub Pages.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#courses">Skip to courses</a>
+  <header class="top">
+    <div class="wrap">
+      <p class="brand">AttendEase</p>
+      <p class="story">US-12 · As a student, I want to view my attendance summary and percentage for each course so that I know where I stand.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-labelledby="page-title">
+      <div>
+        <h1 id="page-title">My attendance</h1>
+        <p id="student" class="muted"></p>
+      </div>
+      <div class="overall">
+        <p class="label">Overall</p>
+        <p id="overall" class="big"></p>
+        <p id="overall-note" class="muted"></p>
+      </div>
+    </section>
+
+    <section id="courses" class="grid" aria-label="Attendance by course"></section>
+
+    <p class="rule muted">Attendance % = (Present + Late) ÷ (Sessions held − Excused), rounded. Courses under 80% are flagged.</p>
+  </main>
+
+  <footer class="wrap foot">
+    <p id="build" class="muted"></p>
+    <p class="muted">CIS4526 Scrum Project · Sprint 2 · Demo data only</p>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

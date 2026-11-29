@@ -1,0 +1,13 @@
+{
+  "name": "attendease",
+  "version": "1.0.0",
+  "description": "AttendEase - CIS4526 Scrum project. US-12 attendance summary, deployed with GitHub Actions and GitHub Pages.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
